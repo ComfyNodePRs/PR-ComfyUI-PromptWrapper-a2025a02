@@ -1,0 +1,86 @@
+{
+    "androgynous": {
+        "text":"androgynous"
+    },
+    "pretty_face": {
+        "text":"pretty face"
+    },
+    "ordinary_face": {
+        "text":"ordinary face"
+    },
+    "ugly_face": {
+        "text":"ugly face"
+    },
+    "facial_asymmetry": {
+        "text":"facial asymmetry"
+    },
+    "disheveled": {
+        "text":"disheveled"
+    },
+    "skin_details": {
+        "text":"skin details"
+    },
+    "skin_pores": {
+        "text":"skin pores"
+    },
+    "skin_imperfections": {
+        "text":"skin imperfections"
+    },
+    "skin_acne": {
+        "text":"skin acne"
+    },
+    "tanned_skin": {
+        "text":"tanned skin"
+    },
+    "bare_face": {
+        "text":"bare face"
+    },
+    "moist_face": {
+        "text":"moist face"
+    },
+    "dried_face": {
+        "text":"dried face"
+    },
+    "dimples": {
+        "text":"dimples"
+    },
+    "wrinkles": {
+        "text":"wrinkles"
+    },
+    "freckles": {
+        "text":"freckles"
+    },
+    "moles": {
+        "text":"moles"
+    },
+    "eyes_details": {
+        "text":"eyes details"
+    },
+    "circular_pupil": {
+        "text":"circular pupil"
+    },
+    "iris_details": {
+        "text":"iris details"
+    },
+    "circular_iris": {
+        "text":"circular iris"
+    },
+    "eyeshadow_make_up": {
+        "text":"eyeshadow"
+    },
+    "eyeliner_make_up": {
+        "text":"eyeliner"
+    },
+    "mascara_make_up": {
+        "text":"mascara"
+    },
+    "blush_make_up": {
+        "text":"blush"
+    },
+    "lipstick_make_up": {
+        "text":"lipstick"
+    },
+    "lip_gloss_make_up": {
+        "text":"lip gloss"
+    }
+}
